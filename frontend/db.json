@@ -1,0 +1,56 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "name": "Modern Downtown Apartment",
+      "type": "Apartment",
+      "location": "New York, NY",
+      "price": 250000,
+      "description": "Beautiful modern apartment in the heart of downtown with stunning city views. Features hardwood floors, updated kitchen, and spacious living area.",
+      "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300&q=80",
+      "coordinates": {
+        "lat": 40.7128,
+        "lng": -74.006
+      }
+    },
+    {
+      "id": "2",
+      "name": "Luxury Beach Villa",
+      "type": "Villa",
+      "location": "Miami, FL",
+      "price": 750000,
+      "description": "Spacious luxury villa with private pool, beach access, and panoramic ocean views. Perfect for entertaining with open floor plan and modern amenities.",
+      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300&q=80",
+      "coordinates": {
+        "lat": 25.7617,
+        "lng": -80.1918
+      }
+    },
+    {
+      "id": "3",
+      "name": "Cozy Family House",
+      "type": "House",
+      "location": "Austin, TX",
+      "price": 450000,
+      "description": "Charming family home in quiet neighborhood with large backyard, updated kitchen, and 3 bedrooms. Close to schools and parks.",
+      "image": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300&q=80",
+      "coordinates": {
+        "lat": 30.2672,
+        "lng": -97.7431
+      }
+    },
+    {
+      "id": 1761421016961,
+      "name": "Hithesh B",
+      "type": "Villa",
+      "price": 45446,
+      "location": "Bangalore, India",
+      "description": "vhgdchchvhj",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300&q=80",
+      "coordinates": {
+        "lat": 40.7128,
+        "lng": -74.006
+      }
+    }
+  ]
+}

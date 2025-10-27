@@ -1,5 +1,5 @@
 const API_BASE = process.env.NODE_ENV === 'production' 
-  ? 'https://your-json-server-url.vercel.app' 
+  ? 'https://react-property-bpmp.vercel.app' 
   : 'http://localhost:3001';
 export const api = {
   getProperties: async () => {

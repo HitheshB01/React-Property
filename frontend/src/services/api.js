@@ -1,5 +1,6 @@
-const API_BASE = 'http://localhost:3001'
-
+const API_BASE = process.env.NODE_ENV === 'production' 
+  ? 'https://your-json-server-url.vercel.app' 
+  : 'http://localhost:3001';
 export const api = {
   getProperties: async () => {
     const response = await fetch(`${API_BASE}/properties`)
